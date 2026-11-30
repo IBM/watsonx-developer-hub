@@ -10,7 +10,7 @@ packages = [
 ]
 
 [tool.poetry.dependencies]
-python = ">=3.11, <3.14"
+python = ">=3.11.5,<3.14"  # Python < 3.11.5 has broken possessive quantifiers in re, which are required for Soup Sieve 3.0
 ibm-watsonx-ai = "^1.5.0"
 langgraph = "^1.2.11"
 langchain-ibm = "^1.1.0"

@@ -1,3 +1,8 @@
+Version 0.2.1
+-------------
+
+Updated minimum version of Python to 3.11.5 for SoupSieve compatibility.
+
 Version 0.2.0
 -------------
 
