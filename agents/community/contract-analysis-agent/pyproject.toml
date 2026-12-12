@@ -1,0 +1,27 @@
+[tool.poetry]
+name = "contract-analysis-agent"
+version = "0.1.0"
+description = "Check contract terms against exact excerpts for human review"
+authors = ["Mouza AlDarmaki"]
+license = "MIT"
+readme = "README.md"
+packages = [{include = "contract_analysis_agent", from = "src"}]
+
+[tool.poetry.dependencies]
+python = ">=3.11,<3.14"
+ibm-watsonx-ai = "^1.5.0"
+
+[tool.poetry.group.dev]
+optional = true
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^9.1"
+jsonschema = "^4.0"
+ibm-watsonx-ai-cli = "^0.7.0"
+
+[tool.pytest.ini_options]
+pythonpath = [".", "src"]
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

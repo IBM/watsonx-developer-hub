@@ -1,0 +1,8 @@
+{
+  "messages": [
+    {
+      "role": "user",
+      "content": "{\"contract\":\"This agreement renews automatically for one year unless cancelled 60 days before expiry. Fees are payable monthly.\",\"terms\":[\"automatic renewal\",\"liability cap\"]}"
+    }
+  ]
+}
