@@ -1,0 +1,6 @@
+.env
+config.toml
+.venv/
+__pycache__/
+.pytest_cache/
+dist/

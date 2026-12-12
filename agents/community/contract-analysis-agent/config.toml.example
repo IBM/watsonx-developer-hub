@@ -1,0 +1,12 @@
+[cli.options]
+stream = false
+payload_path = "examples/request.json"
+
+[deployment.online.parameters]
+model_id = "ibm/granite-4-h-small"
+url = ""
+
+[deployment.software_specification]
+name = ""
+overwrite = false
+base_sw_spec = "genai-A25-py3.12"
